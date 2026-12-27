@@ -1,0 +1,46 @@
+.contact {
+    padding: 80px 10%;
+    background-color: #ffffff;
+    text-align: center;
+}
+
+.contact-content {
+    max-width: 750px;
+    margin: auto;
+}
+
+.contact-content > p:first-child {
+    color: #b7653b;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.contact-content h2 {
+    color: #4a2918;
+    font-size: 36px;
+    margin: 15px 0;
+}
+
+.contact-content > p:nth-of-type(2) {
+    color: #666;
+    line-height: 1.8;
+}
+
+.contact-details {
+    margin-top: 30px;
+    color: #4a2918;
+    line-height: 2;
+}
+@media (max-width: 768px) {
+    .contact {
+        padding: 55px 6%;
+    }
+
+    .contact-content h2 {
+        font-size: 28px;
+    }
+
+    .contact-details {
+        font-size: 14px;
+    }
+}

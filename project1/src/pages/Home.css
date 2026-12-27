@@ -1,0 +1,85 @@
+.home {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    padding: 60px 7%;
+    background: linear-gradient(
+        90deg,
+        #f5eadb,
+        #ead5bd
+    );
+}
+
+.home-image {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.home-image img {
+    width: 100%;
+    max-width: 480px;
+    height: 420px;
+    object-fit: cover;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(74, 41, 24, 0.2);
+    transition: transform 0.4s ease;
+}
+
+.home-image img:hover {
+    transform: scale(1.03);
+}
+
+/* Tablet and mobile responsive design */
+
+@media (max-width: 768px) {
+
+    .home {
+        flex-direction: column;
+        text-align: center;
+        padding: 50px 6%;
+        gap: 30px;
+    }
+
+    .home-content {
+        max-width: 100%;
+    }
+
+    .home-content h1 {
+        font-size: 38px;
+    }
+
+    .home-description {
+        font-size: 15px;
+    }
+
+    .home-image img {
+        height: 300px;
+        max-width: 100%;
+    }
+}
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 20px;
+        padding: 20px 5%;
+    }
+
+    .nav-links {
+        gap: 18px;
+        padding: 0;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .nav-links li {
+        font-size: 14px;
+    }
+
+    .cart-btn {
+        padding: 10px 18px;
+    }
+}

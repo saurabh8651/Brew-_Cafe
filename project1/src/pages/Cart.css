@@ -1,0 +1,139 @@
+.cart {
+    padding: 60px 10%;
+    background-color: #f5ebdd;
+    text-align: center;
+}
+
+.cart h2 {
+    color: #4a2918;
+    font-size: 32px;
+    margin-bottom: 25px;
+}
+
+.cart-item {
+    background-color: #ffffff;
+    padding: 18px 25px;
+    margin: 15px auto;
+    max-width: 600px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+.cart-item h3 {
+    color: #4a2918;
+    font-size: 17px;
+}
+
+.cart-item p {
+    color: #b7653b;
+    font-weight: bold;
+}
+.cart-item img {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-right: 20px;
+}
+.cart-total {
+    max-width: 600px;
+    margin: 30px auto;
+    padding: 20px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+    color: #4a2918;
+}
+.checkout-btn {
+    display: block;
+    margin: 25px auto;
+    padding: 13px 30px;
+    background-color: #4A2918;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.checkout-btn:hover {
+    background-color: #B7653B;
+    transform: translateY(-2px);
+}
+.checkout-btn:disabled {
+    background-color: #999999;
+    cursor: not-allowed;
+    transform: none;
+}
+.empty-cart {
+    text-align: center;
+    padding: 50px 20px;
+    color: #4A2918;
+}
+
+.empty-cart h2 {
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.empty-cart p {
+    margin: 8px 0;
+    color: #666666;
+}
+.continue-shopping-btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 25px;
+    background-color: #4A2918;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: 0.3s ease;
+}
+
+.continue-shopping-btn:hover {
+    background-color: #B7653B;
+    transform: translateY(-2px);
+}
+@media (max-width: 600px) {
+    .cart-item {
+        flex-wrap: wrap;
+        padding: 15px;
+        gap: 12px;
+    }
+
+    .cart-item img {
+        width: 75px;
+        height: 75px;
+    }
+
+    .cart-item h3 {
+        font-size: 15px;
+    }
+
+    .cart-item p {
+        font-size: 14px;
+    }
+
+    .checkout-btn {
+        width: 90%;
+    }
+}
+.remove-btn {
+    background-color: #B7653B;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.remove-btn:hover {
+    background-color: #4A2918;
+}

@@ -1,0 +1,138 @@
+.menu {
+    padding: 80px 7%;
+    background-color: #fffaf3;
+}
+
+/* Menu heading */
+.menu-heading {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.menu-heading p {
+    color: #b7653b;
+    font-weight: bold;
+    letter-spacing: 3px;
+    font-size: 14px;
+}
+
+.menu-heading h2 {
+    color: #4a2918;
+    font-size: 38px;
+    margin: 15px 0;
+}
+
+.menu-heading span {
+    color: #684b3a;
+    font-size: 16px;
+}
+
+/* Product cards container */
+.menu-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+/* Individual product card */
+.menu-card {
+    width: 300px;
+    background-color: #f5eadb;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+/* Card hover effect */
+.menu-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(74, 41, 24, 0.15);
+}
+
+/* Product image */
+.menu-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* Product name */
+.menu-card h3 {
+    color: #4a2918;
+    font-size: 20px;
+    margin: 18px 0 10px;
+}
+
+/* Product description */
+.menu-card p {
+    color: #684b3a;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* Product price */
+.menu-card h4 {
+    color: #b7653b;
+    font-size: 22px;
+    margin: 15px 0;
+}
+
+/* Order button */
+.menu-card button {
+    background-color: #4a2918;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.menu-card button:hover {
+    background-color: #b7653b;
+}
+.menu-quantity {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 12px;
+}
+
+.menu-quantity button {
+    width: 32px;
+    height: 32px;
+    min-width: 32px;
+    padding: 0;
+    box-sizing: border-box;
+    flex-shrink: 0;
+    line-height: 1;
+    border: none;
+    border-radius: 50%;
+    background-color: #4A2918;
+    color: white;
+    font-size: 20px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.menu-quantity button:hover {
+    background-color: #B7653B;
+    transform: scale(1.08);
+}
+
+.menu-quantity span {
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 17px;
+    font-weight: 600;
+    color: #4A2918;
+    line-height: 1;
+}

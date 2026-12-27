@@ -1,0 +1,41 @@
+.about {
+    padding: 80px 10%;
+    background-color: #f5ebdd;
+    text-align: center;
+}
+
+.about-content {
+    max-width: 750px;
+    margin: auto;
+}
+
+.about-content > p:first-child {
+    color: #b7653b;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.about-content h2 {
+    color: #4a2918;
+    font-size: 36px;
+    margin: 15px 0;
+}
+
+.about-content p:last-child {
+    color: #666;
+    font-size: 16px;
+    line-height: 1.8;
+}
+@media (max-width: 768px) {
+    .about {
+        padding: 55px 6%;
+    }
+
+    .about-content h2 {
+        font-size: 28px;
+    }
+
+    .about-content p {
+        font-size: 14px;
+    }
+}
