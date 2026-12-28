@@ -64,3 +64,65 @@
 .nav-links a:hover {
     color: #b7653b;
 }
+.nav-links a {
+    font-weight: 500;
+    position: relative;
+}
+
+.nav-links a::after {
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 2px;
+    background-color: #b7653b;
+    left: 0;
+    bottom: -6px;
+    transition: width 0.3s ease;
+}
+
+.nav-links a:hover::after {
+    width: 100%;
+}
+.nav-links a.active {
+    color: #b7653b;
+    font-weight: 600;
+}
+
+.nav-links a.active::after {
+    width: 100%;
+}
+@media (max-width: 768px) {
+    .navbar {
+        display: grid;
+        grid-template-columns: auto 1fr auto;
+        align-items: center;
+        gap: 5px;
+        padding: 14px 3%;
+    }
+
+    .logo h2 {
+        font-size: 16px;
+        white-space: nowrap;
+    }
+
+    .nav-links {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: clamp(4px, 1.5vw, 10px);
+        margin: 0;
+        padding: 0;
+        min-width: 0;
+    }
+
+    .nav-links li {
+        font-size: clamp(9px, 2vw, 12px);
+        white-space: nowrap;
+    }
+
+    .cart-btn {
+        padding: 7px 8px;
+        font-size: 10px;
+        white-space: nowrap;
+    }
+}
