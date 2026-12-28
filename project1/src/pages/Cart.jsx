@@ -21,10 +21,12 @@ function Cart({ cartItems , setCartItems, setCartCount}) {
                 cartItems.map((item, index) => (
                     <div className="cart-item" key={index}>
                         <img src={item.image} alt={item.name} />
-                        <h3>{item.name}</h3>
+                        <div className="cart-details">
+                            <h3>{item.name}</h3>
                         
-                        <p>Price: ₹{item.price}</p>
-                        <p>Subtotal: ₹{item.price * item.quantity}</p>
+                            <p>Price: ₹{item.price}</p>
+                            <p>Subtotal: ₹{item.price * item.quantity}</p>
+                        </div>
                         <div className="quantity-control">
 
     <button
@@ -82,6 +84,7 @@ function Cart({ cartItems , setCartItems, setCartCount}) {
                     </div>
                 ))
             )}
+            <hr className="cart-divider" />
             <h3 className="cart-total">
                 Total: ₹{totalPrice}
             </h3>

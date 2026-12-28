@@ -1,5 +1,5 @@
 import "./Navbar.css"
-import { Link } from "react-router-dom"
+import { Link ,NavLink} from "react-router-dom"
 function Navbar({cartCount}) {
     return (
         <nav className="navbar">
@@ -8,9 +8,16 @@ function Navbar({cartCount}) {
             </div>
             
 
-            <ul className="nav-Links">
-                <li><Link to="/">Home</Link></li>
-                <li><Link to="/menu">Menu</Link></li>
+            <ul className="nav-links">
+                <li>
+                    <Link
+                        to="/"
+                        onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
+                    >
+                        Home
+                    </Link>
+                </li>
+                <li><NavLink to="/menu">Menu</NavLink></li>
                 <li><Link to="/#about">About Us</Link></li>
                 <li><Link to="/#contact">Contact</Link></li>
             </ul>

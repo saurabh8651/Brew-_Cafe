@@ -39,3 +39,6 @@
         font-size: 14px;
     }
 }
+#about {
+    scroll-margin-top: 90px;
+}
