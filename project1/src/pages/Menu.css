@@ -38,6 +38,9 @@
 /* Individual product card */
 .menu-card {
     width: 300px;
+    max-width: 100%;
+    box-sizing: border-box;
+
     background-color: #f5eadb;
     padding: 20px;
     border-radius: 12px;
@@ -135,4 +138,36 @@
     font-weight: 600;
     color: #4A2918;
     line-height: 1;
+}
+@media (max-width: 768px) {
+    .menu {
+        padding: 60px 5%;
+    }
+
+    .menu-heading {
+        margin-bottom: 35px;
+    }
+
+    .menu-heading h2 {
+        font-size: 30px;
+    }
+
+    .menu-heading span {
+        font-size: 14px;
+    }
+    .menu-container {
+    gap: 20px;
+}
+
+.menu-card {
+    width: 100%;
+    max-width: 350px;
+    padding: 16px;
+}
+.menu-card img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 10px;
+}
 }
