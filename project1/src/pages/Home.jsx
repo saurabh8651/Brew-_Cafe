@@ -1,6 +1,5 @@
-
 import "./Home.css"
-
+import {Link } from "react-router-dom"
 function Home() {
     return (
         <section className="home" id="home">
@@ -22,14 +21,14 @@ function Home() {
                     is made with love, warmth and authentic flavours.
                 </p>
 
-                <button className="home-btn">
+                <Link to="/menu" className="home-btn">
                     Explore Our Menu
-                </button>
+                </Link>
 
             </div>
             <div className="home-image">
                 <img
-                    src="/coffee.jpg"
+                    src="/coffee0.jpg"
                     alt="A cup of freshly brewed coffee"
                 />
             </div>
