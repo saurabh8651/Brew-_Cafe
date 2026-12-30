@@ -2,7 +2,7 @@ import "./Footer.css"
 function Footer() {
     return (
         <footer className="footer">
-            <h2>Brew Café<span>.</span></h2>
+            <h2>Brew Cafe<span></span></h2>
 
             <p>
                 A Cup of Tradition, A Taste of Happiness.
@@ -16,8 +16,11 @@ function Footer() {
             </div>
 
             <p className="copyright">
-                © 2026 Brew Café. All Rights Reserved.
+                © 2026 Brew Cafe All Rights Reserved
             </p>
+            <p className="footer-credit">
+    <p>✨ Created with passion by Saurabh Singh ❤️</p>
+</p>
         </footer>
     )
 }
