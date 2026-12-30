@@ -43,4 +43,34 @@
     .contact-details {
         font-size: 14px;
     }
+    .contact-content > p:nth-of-type(2) {
+    font-size: 14px;
+    }
+
+    .contact-details {
+        font-size: 14px;
+        overflow-wrap: anywhere;
+        line-height: 1.8;
+    }
+    .contact-details {
+    margin-top: 22px;
+    }
+
+    .contact-content h2 {
+        margin: 12px 0;
+    }
+    
+}
+.contact {
+    scroll-margin-top: 90px;
+}
+.contact-details a {
+    color: #b7653b;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.contact-details a:hover {
+    color: #4a2918;
+    text-decoration: underline;
 }
