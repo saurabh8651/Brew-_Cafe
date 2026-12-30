@@ -13,9 +13,27 @@ function Contact() {
                 </p>
 
                 <div className="contact-details">
-                    <p>📍 Location: New Delhi, India</p>
-                    <p>📧 Email: Saurabh@gmail.com.com</p>
-                    <p>📞 Phone: +91 9300000016</p>
+                    <p>
+                        Location:{" "}
+                        <a
+                            href="https://maps.app.goo.gl/1Q4r7zk5WHZsvrg46"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                         >
+                            Duhai, Ghaziabad, U.P., India
+                        </a>
+                    </p>
+                    <p>
+                         Email: <a href="mailto:brewcafe@gmail.com">
+                            brewcafe@gmail.com
+                        </a>
+                    </p>
+
+                    <p>
+                        Phone: <a href="tel:+91 9300000016">
+                        +91 9300000016
+                        </a>
+                    </p>
                 </div>
             </div>
         </section>
