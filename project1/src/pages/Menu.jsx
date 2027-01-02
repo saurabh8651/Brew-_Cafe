@@ -1,77 +1,53 @@
+
 import "./Menu.css"
+import { useEffect, useState } from "react"
 
-function Menu({cartItems=[],setCartCount, setCartItems}) {
+function Menu({ cartItems = [], setCartCount, setCartItems }) {
+
+    const [coffees, setCoffees] = useState([])
+
+    // Fetch menu items from Spring Boot backend
+    useEffect(() => {
+        fetch("http://localhost:8080/api/menu")
+            .then((response) => response.json())
+            .then((data) => {
+                setCoffees(data.map((item) => ({
+                    ...item,
+                    image: item.imageUrl
+                })))
+            })
+            .catch((error) => {
+                console.error("Error fetching menu:", error)
+            })
+    }, [])
+
     const updateQuantity = (coffee, change) => {
-    const existingItem = cartItems.find(
-        (item) => item.id === coffee.id
-    )
 
-    if (!existingItem && change === -1) return
-
-    if (!existingItem && change === 1) {
-        setCartItems((prevItems) => [
-            ...prevItems,
-            { ...coffee, quantity: 1 }
-        ])
-    } else {
-        setCartItems((prevItems) =>
-            prevItems
-                .map((item) =>
-                    item.id === coffee.id
-                        ? { ...item, quantity: item.quantity + change }
-                        : item
-                )
-                .filter((item) => item.quantity > 0)
+        const existingItem = cartItems.find(
+            (item) => item.id === coffee.id
         )
-    }
 
-    setCartCount((prevCount) => Math.max(0, prevCount + change))
-}
+        if (!existingItem && change === -1) return
 
-    const coffees = [
-        {
-            id: 1,
-            name: "South Indian Filter Coffee",
-            description: "Traditional filter coffee with rich aroma.",
-            price: 60,
-            image: "/filter-coffee.jpg"
-        },
-        {
-            id: 2,
-            name: "Cold Coffee",
-            description: "Chilled coffee with creamy goodness.",
-            price: 120,
-            image: "/cold-coffee.jpg"
-        },
-        {
-            id: 3,
-            name: "Cappuccino",
-            description: "Espresso topped with smooth milk foam.",
-            price: 110,
-            image: "/cappuccino.jpg"
-        },
-        {
-        id: 4,
-        name: "Chocolate Mocha",
-        description: "Coffee blended with rich chocolate.",
-        price: 140,
-        image: "/chocolate-mocha.jpg"
-    },
-    {
-        id: 5,
-        name: "Masala Chai",
-        description: "Indian tea infused with aromatic spices.",
-        price: 40,
-        image: "/masala-chai.jpg"
-    },
-    {
-        id: 6,
-        name: "Bun Maska",
-        description: "Soft buttery bun, perfect with hot coffee.",
-        price: 50,
-        image: "/bun-maska.jpg"
+        if (!existingItem && change === 1) {
+            setCartItems((prevItems) => [
+                ...prevItems,
+                { ...coffee, quantity: 1 }
+            ])
+        } else {
+            setCartItems((prevItems) =>
+                prevItems
+                    .map((item) =>
+                        item.id === coffee.id
+                            ? { ...item, quantity: item.quantity + change }
+                            : item
+                    )
+                    .filter((item) => item.quantity > 0)
+            )
+        }
+
+        setCartCount((prevCount) => Math.max(0, prevCount + change))
     }
-    ]
 
     return (
         <section className="menu" id="menu">
