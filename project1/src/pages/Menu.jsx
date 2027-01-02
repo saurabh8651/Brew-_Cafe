@@ -58,6 +58,21 @@ function Menu({ cartItems = [], setCartCount, setCartItems }) {
                 <span>Freshly brewed happiness in every cup.</span>
             </div>
 
+            <div className="backend-notice">
+    <h3>☕ Something Special Is Brewing! ❤️</h3>
+
+    <p>
+        We're working behind the scenes to make your Brew Café
+        experience even better! 🚀 Our backend is currently under
+        development, and we're preparing a smoother, better way
+        for you to enjoy your favourite treats.
+    </p>
+
+    <span>
+        ✨ Stay tuned — something exciting is coming your way!
+    </span>
+</div>
+
             <div className="menu-container">
 
                 {coffees.map((coffee) => (
